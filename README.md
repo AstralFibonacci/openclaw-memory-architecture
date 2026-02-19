@@ -4,6 +4,8 @@
 
 OpenClaw agents lose context between sessions. This architecture gives your agent durable knowledge, daily logs, domain-specific memory, and a navigational structure inspired by Obsidian-style knowledge graphs — so every file knows where it sits and what it connects to.
 
+This builds on OpenClaw's default two-layer memory system (memory.md + memory/YYYY-MM-DD.md) by adding navigational structure — Holon Portals, MOCs, and wikilinks — so the agent doesn't just remember things, it knows how they connect.
+
 ---
 
 ## Core Concepts
